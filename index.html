@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>PANTAS BAGINDA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav id="side"></nav>
+<div id="main"><header id="top"><button class="btn" id="burger" onclick="document.getElementById('side').classList.toggle('open')">☰</button><h1 id="ttl"></h1><span class="mut" id="who"></span></header><main id="view"></main></div>
+<div id="modal" onclick="if(event.target===this)closeM()"><div id="mb"></div></div><div id="toast"></div>
+<!-- Urutan skrip penting: app.js harus terakhir -->
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/views.js"></script>
+<script src="js/profil.js"></script>
+<script src="js/actions.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
